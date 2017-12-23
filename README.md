@@ -106,7 +106,7 @@ Emily wins because she received a profit of 33% from the daily profits from the 
 
 Since Emily submitted Ethereum, she received her profit in Ethereum
 
-Alex, Britney and Charlie win because they each received a collective 33% from the total daily generated profits Agora generated, since they bought and held tokens from the Alkemi ICO sale, which funded the creation of the protocol.
+Alex, Britney and Charlie win because they each received a collective 33% from the total daily generated profits Alkemi generated, since they bought and held tokens from the Alkemi ICO sale, which funded the creation of the protocol.
 
 The shareholders are also happy with their investment, because they received regular dividends that often increase in size and volume as the protocol activity grows, across all coin pairs.
 
