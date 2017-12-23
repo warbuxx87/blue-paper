@@ -86,52 +86,52 @@ Current Profit Distributions Balances USD equiv:
 
 ### The AMP Protocol Step 4 - Funder Dividends
 
-After the daily dividend period has completed, the AMP smart contract issues the profit balances for BTC equally to all cryptocurrency wallets that still currently hold an equal or greater aBTC amount that they contained in the previous 24 hr balance snapshot period.
+* After the daily dividend period has completed, the AMP smart contract issues the profit balances for BTC equally to all cryptocurrency wallets that still currently hold an equal or greater aBTC amount that they contained in the previous 24 hr balance snapshot period.
 
-Since Adam’s wallet had 5 aBTC balance at the last 24 hr snapshot and still has a balance of 5 aBTC at time of the daily dividend distribution he is awarded a dividend.
+* Since Adam’s wallet had 5 aBTC balance at the last 24 hr snapshot and still has a balance of 5 aBTC at time of the daily dividend distribution he is awarded a dividend.
 
-Since Adam is currently the only user who holds 5 aBTC POA tokens, he receives 100% of the $4 equiv daily profits of real BTC
+* Since Adam is currently the only user who holds 5 aBTC POA tokens, he receives 100% of the $4 equiv daily profits of real BTC
 
-Since Emily is currently the only user who holds 5 aETH POA tokens, she receives the $4 USD equiv daily profits of real ETH.
+* Since Emily is currently the only user who holds 5 aETH POA tokens, she receives the $4 USD equiv daily profits of real ETH.
 
 ### The AMP Protocol Step 5 - Alkemi Token holder Dividends
 
-The Alkemi token holders receive the $2 equiv of ETH and $2 equiv of BTC.
+* The Alkemi token holders receive the $2 equiv of ETH and $2 equiv of BTC.
 
-Here’s a rough example of how this could work for demonstration purposes.
+Here’s a rough example of how this works for demonstration purposes.
 
-The AMP smart contract converts the $2 equiv of ETH and $2 equiv of BTC to $4 USDT
+* The AMP smart contract converts the $2 equiv of ETH and $2 equiv of BTC to $4 USDT
 
 The credits are then issued to Alkemi token holders as follows:
 
-Alex owns 2 Alkemi Tokens, and receives a dividend of $2 USDT
+* Alex owns 2 Alkemi Tokens, and receives a dividend of $2 USDT
 
-Britney owns 1.5 Alkemi Tokens, and receives a dividend of $1.5 USDT
+* Britney owns 1.5 Alkemi Tokens, and receives a dividend of $1.5 USDT
 
-Charlie owns .5 Alkemi Tokens, and receives a dividend of $0.50 USDT
+* Charlie owns .5 Alkemi Tokens, and receives a dividend of $0.50 USDT
 
 ### Summary of What Happened.
 
-Adam wins because he received a profit of 33% from the daily profits generated from Bitcoin Arbitrage Transactions in exchange for use of his 5 Bitcoin.
+* Adam wins because he received a profit of 33% from the daily profits generated from Bitcoin Arbitrage Transactions in exchange for use of his 5 Bitcoin.
 
-Since Adam submitted Bitcoins, he received his profit in Bitcoins.
+* Since Adam submitted Bitcoins, he received his profit in Bitcoins.
 
-Emily wins because she received a profit of 33% from the daily profits from the Ethereum arbitrage transactions in exchange for use of her 10 Ethereum.
+* Emily wins because she received a profit of 33% from the daily profits from the Ethereum arbitrage transactions in exchange for use of her 10 Ethereum.
 
-Since Emily submitted Ethereum, she received her profit in Ethereum
+* Since Emily submitted Ethereum, she received her profit in Ethereum
 
-Alex, Britney and Charlie win because they each received a collective 33% from the total daily generated profits Alkemi generated, since they bought and held tokens from the Alkemi ICO sale, which funded the creation of the protocol.
+* Alex, Britney and Charlie win because they each received a collective 33% from the total daily generated profits Alkemi generated, since they bought and held tokens from the Alkemi ICO sale, which funded the creation of the protocol.
 
-The shareholders are also happy with their investment, because they received regular dividends that often increase in size and volume as the protocol activity grows, across all coin pairs.
+* The shareholders are also happy with their investment, because they received regular dividends that often increase in size and volume as the protocol activity grows, across all coin pairs.
 
-The value of their dividends will increase over time, since the supply of Alkemi tokens cannot increase after the final public ICO round completed.
+* The value of their dividends will increase over time, since the supply of Alkemi tokens cannot increase after the final public ICO round completed.
 
 ### The AMP Protocol Step 6 - Return of Funds
 
-Adam is worried the price of Bitcoin is going to drop so he submits his balance of 5 aBTC to the AMP smart contract.
+* Adam is worried the price of Bitcoin is going to drop so he submits his balance of 5 aBTC to the AMP smart contract.
 
-The Alkemi smart contract receives a balance of 5 aBTC, and after the appropriate confirmations this triggers the AMP off-chain engine to analyze the AMP Wallet balances for Bitcoin across its exchange wallet network. The protocol selects the best exchange wallet based on current BTC balance to withdrawal the balance from, and executes a withdrawal action from the exchange wallet of 5 BTC and sends it to the AMP smart contract (which is the only wallet it can send to ).
+* The Alkemi smart contract receives a balance of 5 aBTC, and after the appropriate confirmations this triggers the AMP off-chain engine to analyze the AMP Wallet balances for Bitcoin across its exchange wallet network. The protocol selects the best exchange wallet based on current BTC balance to withdrawal the balance from, and executes a withdrawal action from the exchange wallet of 5 BTC and sends it to the AMP smart contract (which is the only wallet it can send to ).
 
-Upon receiving the amount of 5 BTC from the whitelisted AMP exchange wallet, AMP looks for a matching balance of 5 aBTC received transaction on it’s past transaction ledger, and creates a send order of 5 BTC to the corresponding wallet address that submitted the amount of 5 aBTC.
+* Upon receiving the amount of 5 BTC from the whitelisted AMP exchange wallet, AMP looks for a matching balance of 5 aBTC received transaction on it’s past transaction ledger, and creates a send order of 5 BTC to the corresponding wallet address that submitted the amount of 5 aBTC.
 
-Before the outgoing BTC order is confirmed, the balance of 5 aBTC are first destroyed. Once the POA tokens are destroyed, it proceeds to complete the send order of 5 BTC back to Adam’s Bitcoin wallet.
+* Before the outgoing BTC order is confirmed, the balance of 5 aBTC are first destroyed. Once the POA tokens are destroyed, it proceeds to complete the send order of 5 BTC back to Adam’s Bitcoin wallet.
