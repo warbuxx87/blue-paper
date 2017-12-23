@@ -5,6 +5,20 @@
 Ryan Breen
 November 5, 2017
 
+## Key Points
+* A trust-less open protocol designed to monetize coin-price inefficiencies among fragmented centralized exchanges.
+
+* Seamless - node to node – decentralized arbitrage to make low-risk returns on more than 1700 tokens and growing. 
+
+* An inversion of the traditional hedge fund model from crowdsourced liquidity - distributed economics  with no need to hedge returns to fiat.
+
+* The Arbitrage Market  Protocol injects liquidity at the public and private node exchange level without taking custody of users funds. 
+
+* Harness proprietary off-chain trading technology to facilitate high-frequency transactions on rapidly expanding decentralized networks with 1.8m pairwise combinations.
+
+* Alkemi's token value derives from the frictionless enablement of hyper scaled liquidity to earn pass-through arbitrage economics to the community.
+
+
 ## How it Works
 
 **User 1:**
