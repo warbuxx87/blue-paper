@@ -23,59 +23,59 @@ November 5, 2017
 
 **User 1:**
 
-Adam has 5 Bitcoins in his wallet.
+* Adam has 5 Bitcoins in his wallet.
 
-Adam sends his 5 Bitcoins to the AMP smart contract from his wallet.
+* Adam sends his 5 Bitcoins to the AMP smart contract from his wallet.
 
-The AMP smart contract verifies the validity of Adam’s Bitcoins on the blockchain ledger, if the coins are valid, it creates 5 new proof of asset (POA) tokens called aBTC.
+* The AMP smart contract verifies the validity of Adam’s Bitcoins on the blockchain ledger, if the coins are valid, it creates 5 new proof of asset (POA) tokens called aBTC.
 
-Adam receives 5 aBTC which represent he has a balance of 5 Bitcoin in the AMP protocol.
+* Adam receives 5 aBTC which represent he has a balance of 5 Bitcoin in the AMP protocol.
 
-The 5 aBTC Adam has in his wallet, will be how the protocol identifies where to send BTC dividends to, by checking the wallet for its balance on a periodic basis.
+* The 5 aBTC Adam has in his wallet, will be how the protocol identifies where to send BTC dividends to, by checking the wallet for its balance on a periodic basis.
 
 **User 2:**
 
-Emily has 10 Ethereum in her wallet
+* Emily has 10 Ethereum in her wallet
 
-Emily sends her 10 Ethereum to the AMP smart contract from her wallet
+* Emily sends her 10 Ethereum to the AMP smart contract from her wallet
 
-The AMP smart contract verifies the validity of Emily’s Ethereum on the blockchain ledger, if the coins are valid, it creates 10 new proof of asset (POA) tokens called aETH.
+* The AMP smart contract verifies the validity of Emily’s Ethereum on the blockchain ledger, if the coins are valid, it creates 10 new proof of asset (POA) tokens called aETH.
 
-Emily receives 10 aETH tokens which represent she has a balance of 10 Ethereum in the AMP protocol.
+* Emily receives 10 aETH tokens which represent she has a balance of 10 Ethereum in the AMP protocol.
 
-The 10 aETH Emily has in her wallet, will be how the protocol identifies where to send ETH dividends to, by checking the wallet for its POA balance on a periodic basis.
+* The 10 aETH Emily has in her wallet, will be how the protocol identifies where to send ETH dividends to, by checking the wallet for its POA balance on a periodic basis.
 
 ### The AMP Protocol - Step 1 Balance Management
 
-The AMP Protocol takes Adam’s 5 BTC and Emily’s 10 ETH and distributes them through their respective blockchain networks to various decentralized exchange wallets. The wallet destination addresses are hard-coded and white-listed on the AMP smart contract.
+* The AMP Protocol takes Adam’s 5 BTC and Emily’s 10 ETH and distributes them through their respective blockchain networks to various decentralized exchange wallets. The wallet destination addresses are hard-coded and white-listed on the AMP smart contract.
 
-It is not possible for the smart contract’s wallet addresses to be changed without a passing majority vote from the Alkemi token holders.
+* It is not possible for the smart contract’s wallet addresses to be changed without a passing majority vote from the Alkemi token holders.
 
 ### The AMP Protocol - Step 2 The Matching Engine
 
-The AMP matching engine is an off-chain market monitor and order execution engine that watches for price differences across different crypto exchanges.
+* The AMP matching engine is an off-chain market monitor and order execution engine that watches for price differences across different crypto exchanges.
 
-In this example the trading engine queries each of the crypto exchange wallets inside the AMP protocol, and discovers that it contains 2.5 BTC and 5 ETH on exchange A, and 2.5 BTC and 5 ETH on exchange B.
+* In this example the trading engine queries each of the crypto exchange wallets inside the AMP protocol, and discovers that it contains 2.5 BTC and 5 ETH on exchange A, and 2.5 BTC and 5 ETH on exchange B.
 
-In this example, the matching engine finds a 2% price difference for the amount of 2 ETH present between exchanges A & B.
+* In this example, the matching engine finds a 2% price difference for the amount of 2 ETH present between exchanges A & B.
 
-When the matching engine finds that the ETH/BTC market pair contains a price difference greater than the trading fee costs between exchange A & B for ETH, it issues:
+* When the matching engine finds that the ETH/BTC market pair contains a price difference greater than the trading fee costs between exchange A & B for ETH, it issues:
 
-buy 2 ETH with BTC order to the lower priced ETH exchange,
+* buy 2 ETH with BTC order to the lower priced ETH exchange,
 
-while simultaneously issuing
+* while simultaneously issuing
 
-sell 2 ETH with BTC order to the higher priced ETH exchange.
+* sell 2 ETH with BTC order to the higher priced ETH exchange.
 
-The matching engine verifies that both orders have successfully completed on each exchange, before continuing to Step 3.
+* The matching engine verifies that both orders have successfully completed on each exchange, before continuing to Step 3.
 
 ### The AMP Protocol - Step 3 The Book Keeper
 
-The resulting trade execution orders from step 2 nets a trade surplus of an additional .00161 BTC realized gain, or approximately $12.12 USD.
+* The resulting trade execution orders from step 2 nets a trade surplus of an additional .00161 BTC realized gain, or approximately $12.12 USD.
 
-The protocol then takes the BTC equivalent profit of $12 and immediately sells $6 or 50% worth of the surplus back for ETH on the higher priced ETH exchange.
+* The protocol then takes the BTC equivalent profit of $12 and immediately sells $6 or 50% worth of the surplus back for ETH on the higher priced ETH exchange.
 
-The AMP Protocol then takes 33% or $2 worth of both the ETH and BTC profit balances and stores them in Alkemi token shareholders DAO contract.
+* The AMP Protocol then takes 33% or $2 worth of both the ETH and BTC profit balances and stores them in Alkemi token shareholders account.
 
 Current Profit Distributions Balances USD equiv:
 
