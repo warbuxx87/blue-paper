@@ -6,7 +6,7 @@ Ryan Breen
 November 5, 2017
 
 ## Key Points
-* A trust-less open protocol designed to monetize coin-price inefficiencies among fragmented centralized exchanges.
+* A trust-less open protocol designed to monetize coin-price inefficiencies among fragmented centralized & decentralized exchanges.
 
 * Seamless - node to node – decentralized arbitrage to make low-risk returns on more than 1700 tokens and growing. 
 
