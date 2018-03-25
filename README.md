@@ -236,10 +236,15 @@ Before the outgoing BTC order is confirmed, the balance of 5 aBTC are first dest
 Adam **wins** because he received a profit of 33% from the daily profits generated from Bitcoin Arbitrage Transactions on the Alkemi Protocol in exchange for use of his 5 Bitcoin. 
 
 Since Adam submitted Bitcoins, he received his profit in Bitcoins.
+
 Emily **wins** because she received a profit of 33% from the daily profits from the Ethereum Arbitrage Transactions on the Alkemi Protocol in exchange for use of her 10 Ethereum.
+
 Since Emily submitted Ethereum, she received her profit in Ethereum.
+
 Alex, Britney and Charlie **win** because they each received a collective 33% from the total daily generated profits Alkemi generated, since they bought and held tokens from the Alkemi ICO sale, which funded the creation of the protocol. 
-The shareholders are also happy with their investment, because they received regular dividends that often increase in size and volume as the protocol activity grows, across all coin pairs. 
+
+The token holders are also happy with their investment, because they received regular dividends that often increase in size and volume as the protocol activity grows, across all coin pairs. 
+
 The value of their dividends will increase over time, since the supply of Alkemi tokens cannot increase after the final public ICO round completed. 
 
 
