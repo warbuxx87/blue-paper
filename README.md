@@ -1,4 +1,4 @@
-# Arbitrage Market Protocol
+# Alkemi Blue Paper
 
 ### High Level Conceptual Overview
 
