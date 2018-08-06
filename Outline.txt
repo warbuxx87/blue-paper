@@ -1,0 +1,28 @@
+Abstract
+
+Value Proposition Summary (one paragraph or less)
+
+Introduction
+
+What is the problem being solved? (Opportunity)
+
+Description of the Alkemi.ai solution (Detail)
+Introduction to decentralized automatic arbitrage
+
+System architecture
+
+Competition
+Alekmi.ai Advantages
+Team 
+
+Token economics
+Security Token
+Utility token
+Staking
+
+FAQ
+
+Appendix:
+Analysis of system characteristics
+Performance metrics
+
