@@ -1,3 +1,14 @@
+# Arbitrage Market Protocol — Blue Paper
+
+> The original Alkemi blue paper (2017) describing the Arbitrage Market Protocol, with supporting architecture diagrams.
+
+**About this repo:** The founding design document for Alkemi, written by me in December 2017. The architecture diagram is in `Alkemi - AMP Diagram.pdf`.
+
+---
+
+<details open>
+<summary><b>Original README</b></summary>
+
 # Alkemi Blue Paper
 
 ### High Level Conceptual Overview
@@ -278,3 +289,6 @@ When you authorize an ETF transfer from your US bank account, Gemini instantly c
 The token allowance feature based on Ethereum essentially works in the same way. The Alkemi protocol utilizes the token allowance function and grants a smart contract authorization to withdraw a token balance from its liquidity pool to the exchange's hot wallet. The exchange then in turn grants Alkemi an instant credit on its books via their internal exchange API so Alkemi can begin trading. The difference here though is that funds do not leave the wallet until they are approved by a smart contract powered by a multi-consensus oracle after it’s time to settle up with the exchange. 
 
 Think of that last step like a pre-authorization when you swipe your credit card at the gas pump. When you swipe your card it checks with your bank to preauthorize an amount of typically $100. It’s not until after you pump your gas which ends up only being $73 that your credit card company actually settles the exact balance with the gas station. 
+
+
+</details>
